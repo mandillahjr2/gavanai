@@ -1,0 +1,4 @@
+//Avoid multiprocessing issues on python 3.13
+uvicorn app.main:app --reload --reload-use-polling
+
+
